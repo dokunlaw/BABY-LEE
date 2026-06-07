@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-luxury-black: #111111;
+  --color-premium-gold: #D4AF37;
+  --color-pure-white: #FFFFFF;
+  --color-soft-ivory: #F8F6F0;
+  --color-electric-blue: #00BFFF;
+
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Poppins", sans-serif;
+  --font-button: "Montserrat", sans-serif;
+
+  --animate-marquee: marquee 35s linear infinite;
+
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-pure-white);
+  color: var(--color-luxury-black);
+  font-family: var(--font-body);
+}
+
+.transition-electric {
+  transition: all 0.3s ease;
+}
+
+.hover-electric:hover {
+  color: var(--color-electric-blue) !important;
+}
+
+.bg-hover-electric:hover {
+  background-color: var(--color-electric-blue) !important;
+  color: var(--color-pure-white) !important;
+  border-color: var(--color-electric-blue) !important;
+}
